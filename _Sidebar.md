@@ -2,6 +2,7 @@
 # Modules
   * [[Attachments]]
   * [[Firearms]]
+  * [[Modifiers]]
   * [[Other]]
 
 # Other
