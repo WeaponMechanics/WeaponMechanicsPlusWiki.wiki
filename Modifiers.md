@@ -34,13 +34,40 @@ Modifier:
       - distance damage
     Mechanics: <Mechanics>  # You can use Replace_Mechanics instead
 
+  Shoot_Modifier:
+    Projectile_Amount: <IntModifier>
+    Projectile_Speed: <DoubleModifier>
+
+  Projectile_Modifier:
+
+    # ProjectileSettings modifiers
+    Override_Projectile_Settings: <ProjectileSettings>
+    Gravity: <DoubleModifier>
+    Minimum_Speed: <DoubleModifier>
+    Maximum_Speed: <DoubleModifier>
+    Max_Alive_Ticks: <IntModifier>
+    Drag:
+      Base: <DoubleModifier>
+      In_Water: <DoubleModifier>
+      When_Raining_Or_Snowing: <DoubleModifier>
+    
+    # Sticky modifiers
+    Override_Sticky: <Sticky>
+
+    # Through modifiers
+    Override_Through: <Through>
+    Maximum_Through_Amount: <IntModifier>
+    
+    # Bouncy modifiers
+    Override_Bouncy: <Bouncy>
+    Maximum_Bounce_Amount: <IntModifier>
+
   Reload_Modifier:
     Magazine_Size: IntModifier
     Ammo_Per_Reload: IntModifier
     Reload_Duration: IntModifier
     Shoot_Delay_After_Reload: IntModifier
     Mechanics: <Mechanics>  # You can use Replace_Mechanics instead
-    # TODO work out ammo stuff
 
   Scope_Modifier:
     Zoom_Amount: <DoubleModifier>
@@ -50,6 +77,6 @@ Modifier:
       - <DoubleModifie>r
     Mechanics: <Mechanics>  # You can use Replace_Mechanics instead
 
-  Replace_Projectile: <Projectile>  # completely override projectile 
-  Replace_Explosion: <Explosion>  # completely override explosion
+  Explosion_Modifier:
+    Override_Explosion: <Explosion>  # completely override explosion
 ```
