@@ -56,5 +56,7 @@ laser:
 ```
 
 > Wait...  Doesn't this mean I can have a weapon switch to a weapon with a firemode?
+
 Yes! Though I don't see why you would want that... Maybe a taser with a drive stun that
-cannot go back to a taser gun? 
+cannot go back to a taser gun? Either way, if you are having issues, 90% of the time it is
+because you forgot to make the circle of `Fire_Mode`. 
