@@ -1,6 +1,6 @@
 ## Modules
 * [[Attachments]]
-* [[Firearms]]
+* [[Firemodes]]
 * [[Other]]
 
 ## Getting Started
