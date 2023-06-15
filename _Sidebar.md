@@ -1,7 +1,7 @@
 > ### [[Home]]
 # Modules
   * [[Attachments]]
-  * [[Firearms]]
+  * [[Firemodes]]
   * [[Modifiers]]
   * [[Other]]
 
