@@ -32,11 +32,28 @@ Modifier:
     Armor_Damage: <IntModifier>
     Damage_Dropoff:  
       - distance damage
-    Mechanics: <Mechanics>  # You can use Replace_Mechanics instead
+    Add_Damage_Modifier: <DamageModifier>  # can use Replace_Damage_Modifier instead
+    Add_Mechanics: <Mechanics>  # can use Replace_Mechanics instead
+    Add_Kill_Mechanics: <Mechanics>  # can use Replace_Kill_Mechanics instead
+    Backstab:
+      Add_Mechanics: <Mechanics>  # can use Replace_Mechanics instead
+    Critical_Hit:
+      Add_Mechanics: <Mechanics>  # can use Replace_Mechanics instead
+    Head:
+      Add_Mechanics: <Mechanics>  # can use Replace_Mechanics instead
+    Body:
+      Add_Mechanics: <Mechanics>  # can use Replace_Mechanics instead
+    Arms:
+      Add_Mechanics: <Mechanics>  # can use Replace_Mechanics instead
+    Legs:
+      Add_Mechanics: <Mechanics>  # can use Replace_Mechanics instead
+    Feet:
+      Add_Mechanics: <Mechanics>  # can use Replace_Mechanics instead
 
   Shoot_Modifier:
     Projectile_Amount: <IntModifier>
     Projectile_Speed: <DoubleModifier>
+    Add_Mechanics: <Mechanics>  # can use Replace_Mechanics instead
 
   Projectile_Modifier:
 
@@ -67,7 +84,7 @@ Modifier:
     Ammo_Per_Reload: IntModifier
     Reload_Duration: IntModifier
     Shoot_Delay_After_Reload: IntModifier
-    Mechanics: <Mechanics>  # You can use Replace_Mechanics instead
+    Add_Mechanics: <Mechanics>  # can use Replace_Mechanics instead
 
   Scope_Modifier:
     Zoom_Amount: <DoubleModifier>
@@ -75,8 +92,9 @@ Modifier:
     Zoom_Stacking: 
       - <DoubleModifier>
       - <DoubleModifie>r
-    Mechanics: <Mechanics>  # You can use Replace_Mechanics instead
+    Add_Mechanics: <Mechanics>  # can use Replace_Mechanics instead
 
   Explosion_Modifier:
     Override_Explosion: <Explosion>  # completely override explosion
+    Add_Mechanics: <Mechanics>  # can use Replace_Mechanics instead
 ```
