@@ -31,28 +31,25 @@ For simplicity, these configs will be missing the required Shoot section, since 
 
 ```yaml
 fireball:
-  Info:
-    Fire_Mode:
-      Trigger:
-        Main_Hand: SWAP_HANDS
-        Off_Hand: SWAP_HANDS
-      Next_Mode: heal  # This is the weapon title of the next weapon in the firemode
+  Fire_Mode:
+    Trigger:
+      Main_Hand: SWAP_HANDS
+      Off_Hand: SWAP_HANDS
+    Next_Mode: heal  # This is the weapon title of the next weapon in the firemode
 
 heal:
-  Info:
-    Fire_Mode:
-      Trigger:
-        Main_Hand: SWAP_HANDS
-        Off_Hand: SWAP_HANDS
-      Next_Mode: laser  # This is the weapon title of the next weapon in the firemode
+  Fire_Mode:
+    Trigger:
+      Main_Hand: SWAP_HANDS
+      Off_Hand: SWAP_HANDS
+    Next_Mode: laser  # This is the weapon title of the next weapon in the firemode
 
 laser:
-  Info:
-    Fire_Mode:
-      Trigger:
-        Main_Hand: SWAP_HANDS
-        Off_Hand: SWAP_HANDS
-      Next_Mode: fireball  # The last weapon in the list should circle back to the beginning 
+  Fire_Mode:
+    Trigger:
+      Main_Hand: SWAP_HANDS
+      Off_Hand: SWAP_HANDS
+    Next_Mode: fireball  # The last weapon in the list should circle back to the beginning 
 ```
 
 > Wait...  Doesn't this mean I can have a weapon switch to a weapon with a firemode?
