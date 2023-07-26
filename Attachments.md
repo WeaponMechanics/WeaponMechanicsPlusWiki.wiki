@@ -11,12 +11,8 @@ Attachment:
       - REQUIRE <attachment>
       - DENY <attachment>
     Mechanics: <Mechanics>
-  Unlockable:
-    Item: <ItemSerializer>
-    Experience: <cost>
-    Stats:
-      - <WeaponStat>-<amount>
-      - <etc.>
+  Equip_Mechanics: <Mechanics>
+  Dequip_Mechanics: <Mechanics>
   Modifiers: <Modifier>
   Per_Weapon_Modifiers:
     <WeaponTitle>: <Modifier>
@@ -74,6 +70,12 @@ another attachment REQUIRED before using this attachment.
   * Use `DENY` to prevent an attachment
 * `Mechanics`
   * The [Mechanics](https://github.com/WeaponMechanics/MechanicsMain/wiki/Mechanics) to play when an attachment is denied.
+
+#### `Equip_Mechanics`
+The [Mechanics](https://github.com/WeaponMechanics/MechanicsMain/wiki/Mechanics) to play when the attachment is added to a weapon.
+
+#### `Dequip_Mechanics`
+The [Mechanics](https://github.com/WeaponMechanics/MechanicsMain/wiki/Mechanics) to play when the attachment is removed from a weapon.
 
 #### `Modifiers`
 The [modifiers](Modifiers) that change the weapon's damage, recoil, ammo, etc. If you want to have different modifiers per weapon, you
