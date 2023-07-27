@@ -11,8 +11,8 @@ Attachment:
       - REQUIRE <attachment>
       - DENY <attachment>
     Mechanics: <Mechanics>
-  Equip_Mechanics: <Mechanics>
-  Dequip_Mechanics: <Mechanics>
+  Attach_Mechanics: <Mechanics>
+  Detach_Mechanics: <Mechanics>
   Modifiers: <Modifier>
   Per_Weapon_Modifiers:
     <WeaponTitle>: <Modifier>
@@ -71,10 +71,10 @@ another attachment REQUIRED before using this attachment.
 * `Mechanics`
   * The [Mechanics](https://github.com/WeaponMechanics/MechanicsMain/wiki/Mechanics) to play when an attachment is denied.
 
-#### `Equip_Mechanics`
+#### `Attach_Mechanics`
 The [Mechanics](https://github.com/WeaponMechanics/MechanicsMain/wiki/Mechanics) to play when the attachment is added to a weapon.
 
-#### `Dequip_Mechanics`
+#### `Detach_Mechanics`
 The [Mechanics](https://github.com/WeaponMechanics/MechanicsMain/wiki/Mechanics) to play when the attachment is removed from a weapon.
 
 #### `Modifiers`
